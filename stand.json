@@ -1,6 +1,6 @@
 {
- "build": 202612311111,
- "version": "0.3.0 (12311111)",
+ "build": 202612311126,
+ "version": "0.4.0 (12311126)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
@@ -17,18 +17,21 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "5e274581cd4edba2cd4ece48320c19316187e938e391c1fe402961bec8cf818c",
-   "size": 41847272,
+   "sha256": "f8c3c0cc2d103e5c58d5a7f752c61d55211ceef78f4acfc2ce2c471ba9c6f8e3",
+   "size": 52262408,
    "parts": [
-    "9eefd57cad97985967ab48762998d160e99d652902acc36e4c3a38284831ff5c",
-    "93afbbbf1d00ed50c08933f50fca21ae2c12cbd5a9c08df3ca838ad0f91818a9",
-    "3b2655e45e15e6a4ca06307ef88c44b1ae6c390e799c2d954c4ac8b29c525e9b"
+    "f1f730cb27bb9ea847f697bcb256c6155955be30589865e5d1ed567630bfcd6d",
+    "0344be43407d2b2dc50daeec94be5a690ff59d92bd657b356ab60f5d9e8b4fab",
+    "b380cd29e05eebe33fc7874f1163e1d8340403696e7287f966c14e142bf3a135",
+    "b296a2608bf19e3297cfa20f48a246654c857876db7cbafad27b3fc873973c10"
    ]
   }
  },
  "notes": [
-  "Einstellungsseite: Grafik, Ton, Steuerung, Spiel",
-  "Alle Tasten frei belegbar",
-  "Übungshof und Ausrüstung"
+  "Attacken aufladen: Taste halten, loslassen",
+  "Einfache Gegner ohne Flächen, dafür richtige Zauber bei Boss und Fähigkeiten",
+  "Dungeon Knochengrüfte ab dem Tor im Übungshof",
+  "Wabrechts Brücke: einfach mitkämpfen",
+  "Neue Kampfzahlen und Schadensmeter (F5)"
  ]
 }
