@@ -1,0 +1,34 @@
+{
+ "build": 202612311111,
+ "version": "0.3.0 (12311111)",
+ "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
+ "files": {
+  "Emberfour.exe": {
+   "sha256": "2e0d7cee6455f12b87bb8fb51c4c41ac281ebb82c527dfe4182f3c3ea76c4632",
+   "size": 109270016,
+   "parts": [
+    "92e292899f786ad56868118185e039cc852d25b8ef648af119e4e74e6ee8c511",
+    "fcb173f10b4edb9ef36422a9b69265d9fe1964fdddaf6b7eef61bcdaa36151ee",
+    "ca42c591e136ef840df3252ff5beddda26db782d886e905a6615db279c4fa4aa",
+    "6be5d583d31773fa47e23bdab8bbe6a290a5852f0630327f6b3102568a403201",
+    "709a7d966204edff09a5a20dfd68c866c00803610470d2a07deac4ca4a3d516b",
+    "64422fc90c23cb588809c20b98904a4fc9195366f9f27e15d5bfe94f885806d6",
+    "e1ab2e8e5950719bd561a7ab398c7262c27944baa20257d4f3d30b48f8b6a692"
+   ]
+  },
+  "Emberfour.pck": {
+   "sha256": "5e274581cd4edba2cd4ece48320c19316187e938e391c1fe402961bec8cf818c",
+   "size": 41847272,
+   "parts": [
+    "9eefd57cad97985967ab48762998d160e99d652902acc36e4c3a38284831ff5c",
+    "93afbbbf1d00ed50c08933f50fca21ae2c12cbd5a9c08df3ca838ad0f91818a9",
+    "3b2655e45e15e6a4ca06307ef88c44b1ae6c390e799c2d954c4ac8b29c525e9b"
+   ]
+  }
+ },
+ "notes": [
+  "Einstellungsseite: Grafik, Ton, Steuerung, Spiel",
+  "Alle Tasten frei belegbar",
+  "Übungshof und Ausrüstung"
+ ]
+}
