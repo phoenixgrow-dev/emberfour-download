@@ -1,6 +1,6 @@
 {
- "build": 202612311126,
- "version": "0.4.0 (12311126)",
+ "build": 202612311149,
+ "version": "0.5.0 (12311149)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
@@ -17,21 +17,20 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "f8c3c0cc2d103e5c58d5a7f752c61d55211ceef78f4acfc2ce2c471ba9c6f8e3",
-   "size": 52262408,
+   "sha256": "f848fa9dedfaf587b0704df446ea2861033cfdc4dff9fcd9d37f56a02650ee02",
+   "size": 61992020,
    "parts": [
-    "f1f730cb27bb9ea847f697bcb256c6155955be30589865e5d1ed567630bfcd6d",
-    "0344be43407d2b2dc50daeec94be5a690ff59d92bd657b356ab60f5d9e8b4fab",
-    "b380cd29e05eebe33fc7874f1163e1d8340403696e7287f966c14e142bf3a135",
-    "b296a2608bf19e3297cfa20f48a246654c857876db7cbafad27b3fc873973c10"
+    "83b5b2fdb893de836af8dbccb187371c68e47abb3788cbbb274680e4c7142db4",
+    "b393db659333f1d99c8316336a7cf9f940517e69c308719464a8d33fed90b198",
+    "08833ae6c2d733d63f59f4cd9077779a6f4acae808a8e5d44bef720ca80837f5",
+    "3a71720a81b7d01a079e3cfd811aeb074831affff1824db666a49496f12510e1"
    ]
   }
  },
  "notes": [
-  "Attacken aufladen: Taste halten, loslassen",
-  "Einfache Gegner ohne Flächen, dafür richtige Zauber bei Boss und Fähigkeiten",
-  "Dungeon Knochengrüfte ab dem Tor im Übungshof",
-  "Wabrechts Brücke: einfach mitkämpfen",
-  "Neue Kampfzahlen und Schadensmeter (F5)"
+  "Beute: Jeder Boss lässt zwei Items fallen, ihr würfelt darum",
+  "Eigene Rüstungsklasse je Klasse, leuchtende Sets",
+  "Eigene Wohnung und gemeinsames Haus zum Einrichten",
+  "Zauberbalken für alle"
  ]
 }
