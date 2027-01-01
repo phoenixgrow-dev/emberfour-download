@@ -1,6 +1,6 @@
 {
- "build": 202701010607,
- "version": "0.6.1 (01010607)",
+ "build": 202701011114,
+ "version": "0.6.1.1 (01011114)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
@@ -17,10 +17,10 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "6d9a894ed398c2f87118e0441727fc7140d5b7b172a88569cd5d6f1fe84b7f3e",
-   "size": 278615056,
+   "sha256": "1ca1b52bc90219a6980c3866ce56bedb4dfde3dbd4a7169c6255dd82f47f181c",
+   "size": 278615424,
    "parts": [
-    "85157c16374ffe6d05d8b6b62f771393b380fb437ea4d9978a60089025d56d00",
+    "e34965900fc98c78e53e017ffc0df0dbb02d74493f6b3d0b7f6f4a8ca4b884c7",
     "38b0d036ba898abda0e91c631a2157bcc33596042f3978c9b08e10602bb1bae2",
     "662c996afc82a79e68366b4cd25fdb16df5400ab57f1191732ff6333129b76f2",
     "c2e44c8c03f35fe5d5527eaf55bb9324e8d4934641bd598750445eacf16ba58f",
@@ -36,7 +36,7 @@
     "0a77fe3da408c23f6d6f843bdf86186f3578aec717eec9a69fab36dfe83837ae",
     "2db61149d665fc6ed1a62102f5f78eddef8584a57876c74da534f711041f93be",
     "71760897d2d4386c9dc42d94f329f86615bb3aba2b7a263358e73614a0a08f02",
-    "c4f44967d2abbd97579bf0e79b6a15e8090a90fde801346a5c600db064a44b04"
+    "2d0c7448f0e836656800bf62724e85d75adb1d61b1ee9bc892ede346d0d76529"
    ]
   },
   "lizenzen/AMD_FSR_SDK_LICENSE.txt": {
@@ -76,6 +76,6 @@
   }
  },
  "notes": [
-  "Neuer Dungeon: Der laufende Hochofen mit Baron Rußhammer. Regen flutet Räume in den Knochengrüften. Offene Spiele im Heimnetz werden von selbst gefunden. Neue Minimap, Zoom, leichtere Rätsel, weitere Stadt, Kegeln, scharfes Intro. Wer beim Laden stockt, fliegt nicht mehr raus. Alle in der Gruppe brauchen dieselbe Version."
+  "Ein Absturz in der Stadt ist behoben. Alle in der Gruppe brauchen dieselbe Version."
  ]
 }
