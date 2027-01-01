@@ -1,6 +1,6 @@
 {
- "build": 202701012138,
- "version": "0.6.2.7 (01012138)",
+ "build": 202701012241,
+ "version": "0.6.2.8 (01012241)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,10 +38,10 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "c85e8d2845bc3e1d26754bdad1721271251a5151a7f9e179ccb3ae733904284a",
-   "size": 300811924,
+   "sha256": "2ccb4505c7cf2853f734b3f19d20770c4f81e8d4db0a072315ed86ced6e5e6f0",
+   "size": 300819976,
    "parts": [
-    "67ab739e41fdf215c10a29038d5558a0ba1168cf18784adab173aeac6f83f616",
+    "5d52ab115766fc570a78db4de9b46e7ee54b36e7db14418c4f2db0f9f106228f",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
@@ -58,10 +58,10 @@
     "03a359d8cf6919c95160e689ae0a0b6bcab2b249f4ad0b2b3a6f7aabbab2f07d",
     "9e1f33156709367b019b096e7f61b9bf568dd594ab284425dc07043df77b66f5",
     "6343410349a5c64f180c4996fb1e580a76cd8beaf6b1f1d12b2e030cc8d4d0c8",
-    "8ac4da49fefa1ba0b48ae964c89f190ecbea31bfa39ef76bbc26407ac1541688"
+    "f50144a9b2404fc47239c77b4fb07709e91b768dcf6bbb913b62a3c54bef0b40"
    ],
    "packed": [
-    15828283,
+    15828274,
     16299945,
     16531089,
     16425669,
@@ -78,7 +78,7 @@
     12887351,
     12048463,
     14036294,
-    12428822
+    12436418
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,7 +153,9 @@
   }
  },
  "notes": [
-  "Das Charakterfenster zeigt groß, welche Rüstung und welche Waffen du tragen kannst",
-  "Grauer Krempel lässt sich in der Stadt verkaufen"
+  "Als Gast kannst du allein in eine Solo-Inni gehen und kommst danach von selbst in die Runde zurück",
+  "Das Tor zur Solo-Inni wartet im Mehrspieler nicht mehr umsonst auf alle",
+  "Säulen, Birken und Sargstapel fallen vom Treffer weg statt in irgendeine Richtung",
+  "Gesprochene Stimmen gehen im Kampf nicht mehr zwischen Musik und Effekten unter"
  ]
 }

@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.8", "datum": "2027-01-01",
+  "neu": ["Als Gast kannst du allein in eine Solo-Inni gehen und kommst danach von selbst in die Runde zurück"],
+  "behoben": ["Das Tor zur Solo-Inni wartet im Mehrspieler nicht mehr umsonst auf alle", "Säulen, Birken und Sargstapel fallen vom Treffer weg statt in irgendeine Richtung", "Gesprochene Stimmen gehen im Kampf nicht mehr zwischen Musik und Effekten unter"]},
  {"version": "0.6.2.7", "datum": "2027-01-01",
   "neu": ["Das Charakterfenster zeigt groß, welche Rüstung und welche Waffen du tragen kannst"],
   "behoben": ["Grauer Krempel lässt sich in der Stadt verkaufen"]},
