@@ -1,36 +1,79 @@
 {
- "build": 202612311149,
- "version": "0.5.0 (12311149)",
+ "build": 202701010221,
+ "version": "0.6.0 (01010221)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
-   "sha256": "2e0d7cee6455f12b87bb8fb51c4c41ac281ebb82c527dfe4182f3c3ea76c4632",
+   "sha256": "c8888006f274f36d594b2e1007df62c2f0ba999cb8aa1f764f3d23ca82e3649c",
    "size": 109270016,
    "parts": [
-    "92e292899f786ad56868118185e039cc852d25b8ef648af119e4e74e6ee8c511",
+    "d68a82d68183069f87376dff040aa638b807372c5704e0fcf093c41de50cf36a",
     "fcb173f10b4edb9ef36422a9b69265d9fe1964fdddaf6b7eef61bcdaa36151ee",
     "ca42c591e136ef840df3252ff5beddda26db782d886e905a6615db279c4fa4aa",
     "6be5d583d31773fa47e23bdab8bbe6a290a5852f0630327f6b3102568a403201",
     "709a7d966204edff09a5a20dfd68c866c00803610470d2a07deac4ca4a3d516b",
     "64422fc90c23cb588809c20b98904a4fc9195366f9f27e15d5bfe94f885806d6",
-    "e1ab2e8e5950719bd561a7ab398c7262c27944baa20257d4f3d30b48f8b6a692"
+    "457623334f1598b380494307079bfa4507abd6c5948e4a964774c5ef722bda91"
    ]
   },
   "Emberfour.pck": {
-   "sha256": "f848fa9dedfaf587b0704df446ea2861033cfdc4dff9fcd9d37f56a02650ee02",
-   "size": 61992020,
+   "sha256": "cfdb93cb34a7eebb636b5403efad305ac43019bbb99a962335c93d29587cd778",
+   "size": 183394264,
    "parts": [
-    "83b5b2fdb893de836af8dbccb187371c68e47abb3788cbbb274680e4c7142db4",
-    "b393db659333f1d99c8316336a7cf9f940517e69c308719464a8d33fed90b198",
-    "08833ae6c2d733d63f59f4cd9077779a6f4acae808a8e5d44bef720ca80837f5",
-    "3a71720a81b7d01a079e3cfd811aeb074831affff1824db666a49496f12510e1"
+    "7a19be60dbdeb645c6bab0f0f737bf5b7c22149a99dfd44c8695c4b4169841f0",
+    "1c00563d96ac265b6749fb9f9d1d92d2d98f0efa21760b8c2337fa3b6d8e9683",
+    "355a18c52c1e1b1db8af1eba2b49ec66c208d183eae70914bad132b430ef0cc2",
+    "902980b376c562ca66427e163f3dfcc7065b7901ce96733f49c0e7f0012e3430",
+    "ab06b678b18a3c64b20a60b1074a97d09e13b8a36eecce52f3681fb84267f5d7",
+    "9eac3c1576aefa9d0970326a8ae5b3679876a47b8f0a56efd165adba9d38b3b8",
+    "3230a5ef7477d7cd9c8187937407405248d4848875f2691748d237500153aa3f",
+    "256707a0324eafab127ddcb7ac6a4814c01c96b4f2c00908b22e3bd7d1586382",
+    "c259eef6204cf94e0379a03c32fc1c85e9f51f642d7d7222aec6e16ac24486e0",
+    "4c33851790676c7e16736bc6d8f306124fcab0bcab4012e0d7503a9a6a6cde0d",
+    "82d199c38970d2eb08db32321a5a15c510401d816c54a1ec1ed22f6a4fbee1f8"
+   ]
+  },
+  "lizenzen/AMD_FSR_SDK_LICENSE.txt": {
+   "sha256": "d9fc417006f8e127f8d1c5bc48b15ac170939cfe4b4ec1b2328ad5d14a78a18d",
+   "size": 4141,
+   "parts": [
+    "d9fc417006f8e127f8d1c5bc48b15ac170939cfe4b4ec1b2328ad5d14a78a18d"
+   ]
+  },
+  "lizenzen/godot-fsr-upscaler_MIT.txt": {
+   "sha256": "3c07f69484c2a949f4f97ac84f301058a78353ad03d4a29f0afa6f689649118d",
+   "size": 1069,
+   "parts": [
+    "3c07f69484c2a949f4f97ac84f301058a78353ad03d4a29f0afa6f689649118d"
+   ]
+  },
+  "lizenzen/ml_upscaler_LICENSE.txt": {
+   "sha256": "648d50fd43c7cc87f54989048bacbd4589039d8d75884ed691a8996ebc32bc58",
+   "size": 1066,
+   "parts": [
+    "648d50fd43c7cc87f54989048bacbd4589039d8d75884ed691a8996ebc32bc58"
+   ]
+  },
+  "ml_upscaler.dll": {
+   "sha256": "33b1d623cdeb1a0b958b0c8fa57daee5714b2a82a8d1f491d5f3ce984a236fd5",
+   "size": 245248,
+   "parts": [
+    "33b1d623cdeb1a0b958b0c8fa57daee5714b2a82a8d1f491d5f3ce984a236fd5"
+   ]
+  },
+  "ml_upscaler_layer.json": {
+   "sha256": "0e7415cabc75f67b06e8d7a70ead15febfbe5f937c32fcfb7f9c66b55dc3ef60",
+   "size": 294,
+   "parts": [
+    "0e7415cabc75f67b06e8d7a70ead15febfbe5f937c32fcfb7f9c66b55dc3ef60"
    ]
   }
  },
  "notes": [
-  "Beute: Jeder Boss lässt zwei Items fallen, ihr würfelt darum",
-  "Eigene Rüstungsklasse je Klasse, leuchtende Sets",
-  "Eigene Wohnung und gemeinsames Haus zum Einrichten",
-  "Zauberbalken für alle"
+  "Zwölf Klassen mit Level und Talentbäumen",
+  "Eine Stadt, die mitwächst, und großes Umland mit Schloss und Arena",
+  "Reiten, Turniere, Duelle und der Weltboss Summerich",
+  "Ottilie und neue Vorbosse mit Stimmen, dazu Fallen und Geheimkammern",
+  "Neues Startmenü, neue Fenster und Tasten, echte Klänge und ein Intro"
  ]
 }
