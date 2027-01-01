@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.6", "datum": "2027-01-01",
+  "neu": ["Nach einem Event kämpfen alle Geretteten mit, nicht nur der Anführer", "Esc schließt jedes offene Fenster, das oberste zuerst"],
+  "behoben": ["Lagen zwei Fenster übereinander, fing die Kamera nach dem Schließen die Maus"]},
  {"version": "0.6.2.5", "datum": "2027-01-01",
   "neu": [],
   "behoben": ["Das Spiel stürzt nicht mehr ab, wenn du deine Runde übers Internet öffnest"]},
