@@ -1,6 +1,6 @@
 {
- "build": 202701010221,
- "version": "0.6.0 (01010221)",
+ "build": 202701010255,
+ "version": "0.6.0.1 (01010255)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
@@ -17,20 +17,20 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "cfdb93cb34a7eebb636b5403efad305ac43019bbb99a962335c93d29587cd778",
-   "size": 183394264,
+   "sha256": "c44208c8a5497ebde1a4436d1b3ddf472b6ad12cb9258fc587d08938518a8878",
+   "size": 183452508,
    "parts": [
-    "7a19be60dbdeb645c6bab0f0f737bf5b7c22149a99dfd44c8695c4b4169841f0",
+    "bfb9cda3a49b25d06bae95c208003d801de812cd0b0404096b1b75a4d701f80e",
     "1c00563d96ac265b6749fb9f9d1d92d2d98f0efa21760b8c2337fa3b6d8e9683",
     "355a18c52c1e1b1db8af1eba2b49ec66c208d183eae70914bad132b430ef0cc2",
     "902980b376c562ca66427e163f3dfcc7065b7901ce96733f49c0e7f0012e3430",
     "ab06b678b18a3c64b20a60b1074a97d09e13b8a36eecce52f3681fb84267f5d7",
-    "9eac3c1576aefa9d0970326a8ae5b3679876a47b8f0a56efd165adba9d38b3b8",
-    "3230a5ef7477d7cd9c8187937407405248d4848875f2691748d237500153aa3f",
-    "256707a0324eafab127ddcb7ac6a4814c01c96b4f2c00908b22e3bd7d1586382",
-    "c259eef6204cf94e0379a03c32fc1c85e9f51f642d7d7222aec6e16ac24486e0",
-    "4c33851790676c7e16736bc6d8f306124fcab0bcab4012e0d7503a9a6a6cde0d",
-    "82d199c38970d2eb08db32321a5a15c510401d816c54a1ec1ed22f6a4fbee1f8"
+    "629266c4d4fc9e8c9a5009e7889b0c344c491549987d59c05ff0c1d48fa384af",
+    "606ba6873400306ac4b9b129464cb1582e97f2ab1580eef26e18e23f880c5c29",
+    "da9650f6cf855204b0784d31a6c06a76a56c79d08046306ef417aa5b3bacb9e1",
+    "ef668e005297f447e9e2230f9f837b55f1fe93d25d60629f7894aab78c3fccdb",
+    "48342a6aefab8a4f5f68200509af727323fdd0a06488d2380d5c5393f9aed829",
+    "545e2a390d13622854e310a4b6849ab2b9926b95b125608c87c5be94f4bae266"
    ]
   },
   "lizenzen/AMD_FSR_SDK_LICENSE.txt": {
@@ -70,10 +70,7 @@
   }
  },
  "notes": [
-  "Zwölf Klassen mit Level und Talentbäumen",
-  "Eine Stadt, die mitwächst, und großes Umland mit Schloss und Arena",
-  "Reiten, Turniere, Duelle und der Weltboss Summerich",
-  "Ottilie und neue Vorbosse mit Stimmen, dazu Fallen und Geheimkammern",
-  "Neues Startmenü, neue Fenster und Tasten, echte Klänge und ein Intro"
+  "Fehler direkt im Spiel melden: Taste F7 oder im Startmenü",
+  "Stadtleute können im Vorbeigehen sprechen, sobald es Aufnahmen gibt"
  ]
 }
