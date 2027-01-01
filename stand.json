@@ -1,8 +1,20 @@
 {
- "build": 202701011337,
- "version": "0.6.1.2 (01011337)",
+ "build": 202701011704,
+ "version": "0.6.2 (01011704)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
+  "EOSSDK-Win64-Shipping.dll": {
+   "sha256": "b3424fefc43acee976e6e507c3d2ab3cdbe3e73ec55175956f05a6baf9622c2d",
+   "size": 19926968,
+   "parts": [
+    "dbffe05d9fe28437c3a0c13ea604c1562b48557d0f6364b0640d4c06b985d140",
+    "584a7dfcd1c932f35c4226cabbe1b424fae9931ff0fddc3ea353747fd7cf4aed"
+   ],
+   "packed": [
+    7470077,
+    988455
+   ]
+  },
   "Emberfour.exe": {
    "sha256": "c8888006f274f36d594b2e1007df62c2f0ba999cb8aa1f764f3d23ca82e3649c",
    "size": 109270016,
@@ -26,45 +38,57 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "8054f21c8a95f8e60d985ca31b57ef5dd255c544b024340d499603b84d0fbe7b",
-   "size": 280958120,
+   "sha256": "9889873335fa838c00e519cb363a8cdde32316acf2d91ce9738ae3fdee7639d4",
+   "size": 292716980,
    "parts": [
-    "26423383095a64db5b98da902b9f570d4c204efbb46db5983c55d828d15ba787",
-    "38b0d036ba898abda0e91c631a2157bcc33596042f3978c9b08e10602bb1bae2",
-    "662c996afc82a79e68366b4cd25fdb16df5400ab57f1191732ff6333129b76f2",
-    "c2e44c8c03f35fe5d5527eaf55bb9324e8d4934641bd598750445eacf16ba58f",
-    "7474e812bce1b7ed2e4d3287505d7dafc6cff530439eab00809034857def5df4",
-    "df6ecaa28537bff31bdbd296c31cfe7c11f448763f50395ca84c45f46c8c1e53",
-    "1759e61ed60f215392634803c1f0a3c34d16d65eeddd96bd05b0b7d26041491b",
-    "b67029e7804659d8644e2a3b256305716a4ba16519d8307e87b5b00249f2e500",
-    "fbbcfe26bdc6e45214f59c23f09b5dd9dfa44650c870b02b59f02289f1ae79f8",
-    "c62a1158eb4d34ea6e3872006255872c1e59b7630e560a1e9cf6b69e17b75b69",
-    "92cea44eaee23db6e413a30c9ec5f061ccfef0118a22b9c68e982f58ea84eb32",
-    "ee057cc0c9da03e186453b12884e0fff01ddc81368df70cc02abbf8a23b4ae76",
-    "729704444f6a65fe14a95f90f7cf8d0acdecb7bbecd64e0da2f1e3edcf8573a8",
-    "3e12e9bc771ece5939c4dc77afc30efa1dbd6d2eaf941f9e217d813b6f1ee517",
-    "e37d1aa03eda2db21f48e65f1b55f427c8eb16a69655832e2bbc79a077a13ed6",
-    "0b00b762cb8e4404e3d81d881f0b608cbf319ed6c6ec76380653e4062c1b96de",
-    "12fe2af139b84f0bd315cd5f152a8f5599700421b664f36a8bb5b850b0349478"
+    "c2b91a94043a7dca8073ba3ebbc993878a39dd7ad62de849265b0700abcce303",
+    "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
+    "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
+    "ef8af4f84f52ceb09ab3be2d97e5109a0b1d6935aab56af01ac66c700c8486b1",
+    "616a30d441f214c8043d68fe885582fca728a99f1fabc71d560515c231b3129f",
+    "9c76d9246176cbaccd7d1698091a4cf8805d5e65ba98e96c80163cc21221a363",
+    "a88405665765739f755dbfefa14c359a98b87f21296321a633d06778754a36a1",
+    "13c28bb869bf9086013887e39785401791ee95a0bc87dc2f9f7b8cd2099d02da",
+    "84751818d4b0168fdb441ca7a5d5b99ab0aaac6b584234142b6189b313fe8f25",
+    "0e765248559539b13938f881d7ad2154cc4533a44950446f7a66406cfc0bcaa4",
+    "061c65df12cfe5639b6204591983d1bf0213b9c069ca289228b9cf55ea871f45",
+    "e9273d2fcd4811905bd134461f4c00ad293855fb0e520902af3830280ee2a0c7",
+    "d116f0838201f59d6f141ee1985b224e402c1cec5f39da233460152446455cda",
+    "861db1fbcc734c7fed0903a0b87a36d00cf255923c2f46635121d62df873a2bd",
+    "23363820fbc067c0c1a4987663c06cef28fb25b946272c65ac50a303b3a9d8be",
+    "1516ae7bea707948ce0360cbb971a2a4622647407d9ed607465d6d230bb02034",
+    "673e4c451550e6266947d5b3254edc0031a8d98836e0fdcfdc5e5af32af76fce",
+    "f5a605033a16ecf01794dea3a33597bae6690b8447299c1218c5b40e5018cdc6"
    ],
    "packed": [
-    15828356,
-    16299659,
-    16531336,
-    16323041,
-    15992438,
-    16042545,
-    16486395,
-    16683764,
-    16671175,
-    16668648,
-    16651813,
-    16646163,
-    16374106,
-    13553920,
-    12106296,
-    13958529,
-    9919436
+    15828274,
+    16299945,
+    16531089,
+    16458766,
+    15859501,
+    16060675,
+    16317043,
+    16611493,
+    16660815,
+    16675052,
+    16672285,
+    16642827,
+    16640689,
+    15166658,
+    12193022,
+    12418347,
+    14026318,
+    6247532
+   ]
+  },
+  "libeosg.windows.template_release.x86_64.dll": {
+   "sha256": "a08bf8e35830c4d10d47c353cd19c3961e55751215120a9810c9e32b1787b5d0",
+   "size": 1609216,
+   "parts": [
+    "a08bf8e35830c4d10d47c353cd19c3961e55751215120a9810c9e32b1787b5d0"
+   ],
+   "packed": [
+    520370
    ]
   },
   "lizenzen/AMD_FSR_SDK_LICENSE.txt": {
@@ -75,6 +99,16 @@
    ],
    "packed": [
     1677
+   ]
+  },
+  "lizenzen/epic/LIESMICH.txt": {
+   "sha256": "eff5ae419dc676750a31b7abdc8f4fd3ed3b383158f736f8d3e77f3678acc4ef",
+   "size": 1428,
+   "parts": [
+    "eff5ae419dc676750a31b7abdc8f4fd3ed3b383158f736f8d3e77f3678acc4ef"
+   ],
+   "packed": [
+    862
    ]
   },
   "lizenzen/godot-fsr-upscaler_MIT.txt": {
@@ -119,7 +153,9 @@
   }
  },
  "notes": [
-  "Der Launcher: Er sucht beim Start nach Updates, lädt sie von selbst und zeigt, was neu ist",
-  "Beim Laden stehen jetzt Menge, Tempo und Restzeit dabei"
+  "Neuanfang: Alle starten einmal bei null, mit Charakteren und Stadt. Dein alter Stand bleibt als Sicherung auf dem PC, Einstellungen und Tasten bleiben",
+  "Übers Internet zusammen spielen: mit Code für Freunde oder offen für alle, ohne Router einzustellen",
+  "Stürzt der Host ab, übernimmt ein Mitspieler und die Runde geht weiter",
+  "Gäste nehmen den gemeinsamen Fortschritt mit in ihre eigene Stadt"
  ]
 }
