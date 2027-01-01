@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.2", "datum": "2027-01-01",
+  "neu": ["Elite und seltene Gegner: acht Sonderlinge mit eigenem Rahmen, eigenen Angriffen und besserer Beute", "Löcher im Boden sind jetzt echt: Ihr und die Gegner werdet darin langsamer, und wer hineinrennt, stolpert"],
+  "behoben": []},
  {"version": "0.6.2.1", "datum": "2027-01-01",
   "neu": ["Lebensanzeigen mit Gesichtern, und Bosse haben ihren eigenen Schmuckrahmen", "Nach einer Niederlage siehst du groß und deutlich, wie du wieder aufstehst", "Ottilies Letzte Ruhe füllt jetzt die ganze Halle: Weglaufen hilft nicht mehr"],
   "behoben": []},

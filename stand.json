@@ -1,6 +1,6 @@
 {
- "build": 202701011814,
- "version": "0.6.2.1 (01011814)",
+ "build": 202701011845,
+ "version": "0.6.2.2 (01011845)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,47 +38,47 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "412599de6e3d492bb04d3a2d8bec9dabac7c790f8b349bf12e0af889a08c9477",
-   "size": 293311232,
+   "sha256": "10403619972c2ec574ae9f34fef67e2e5bb091eef81d4ec87f3466c6166ac7e0",
+   "size": 298546532,
    "parts": [
-    "6c3b6e42e40cb32ed1252bd764bdf6796fed53be8ee5c1da942050127b443426",
+    "d0e797b371c8c8089fd7b2173e27d3363718840ce4034a465f961b798b2391c2",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
-    "ef8af4f84f52ceb09ab3be2d97e5109a0b1d6935aab56af01ac66c700c8486b1",
-    "616a30d441f214c8043d68fe885582fca728a99f1fabc71d560515c231b3129f",
-    "9c76d9246176cbaccd7d1698091a4cf8805d5e65ba98e96c80163cc21221a363",
-    "2a6f77d800bb27d8f40b00bf41cfb2a7e73d5587b5098f24f63aa420fb481eed",
-    "dd33ba372e270c75ed3b6b6b35e10ba7112a05c9e06b3ca19c3b9f457536bb77",
-    "ae3f138529e8a8d9b06c8e9eb345a5ed54403733a7610369aaadbaf745ec9115",
-    "eae40143f8bdc237308a893695124031c41796f86921cfbed56cbddabab0745f",
-    "9c4315429c840bca5ad05856ca35a591935bd72f9a0f0291fe2575dbc5eb8e97",
-    "1c3749b18566381ba6df021dab0a29339bfa115680758273cf19e352d911da92",
-    "9a08fa21636a1d9bee3bb7bf32b624f625ebc8bff791308e10a597bf474b97c1",
-    "78a62952fac4dcfcb873e2b4b5da533a52c759749d67019bf853d6790e4c13dd",
-    "7ed8eb8913b55ecb5d9f54919990f90325d28dc6fde0f70f8b46c853eaf0b60a",
-    "3a542f7cbbb55613a2ac2275752a37e58295fccc2383794e5a45f4b9dafea39e",
-    "8878d86fc22343c6051db4027a062606482fd7702e405ac0c9643fd6d4ce5d6c",
-    "c2791d041be0eb1aabe9d1189dfccf1d22e1373e131a4b40c1b5e4792edcbb41"
+    "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
+    "4e4b24d382f99af2200760c60f89d7c0de193ced5b81d36cd98c4f93019067aa",
+    "d80f9345973eaac3554e0494087d0baadf6b2568093a423b51a2d5fbf3afd779",
+    "e4d36ac7c439ffb61deaacd942b60eadcdac08e41a549b08f828db48854d73ce",
+    "fe8f4fc6955c6e6fdde7b4cd6876a64b8c6eb30f686a9a16c05ab664a4d8dc01",
+    "9486f77ff26fcae9c0b7cc4ce55e43b642fedd0d6a70a2f7f6b48ed9b9bc3dba",
+    "25a3564af694f8263cbf548c71ae7b5d692f6881a80f04e030f6505df2c5ac44",
+    "4beb3ad12d88def7fb4275bc7b0150f73f17ca138cd0a4fe0545308e9dd26d8f",
+    "d022d87f69e72fc71048f9816716de13165c99cacbf8e0dba28f6d3f162303d5",
+    "2164495b8880650172db935f5dc259331243a9e9145f954740e04d700e47cf58",
+    "87a9589bd505ecee03aa41aa98155d1cab055ce1901273a02c997c405616b4aa",
+    "937e03ef290a75e7aa36be5e7e54912678c6669f86cdbbda1659a22f6c46d6b8",
+    "54f9bd586e6a9c2bd19a9f52aab7a20a70e6cd6d9344768324276e67888a3a17",
+    "2df3bffb41609fcdcb5ab6ba9195a08cea11fe19a787db740c48ce524f3e3b88",
+    "c55a9e7c1361ddc6912445fa4c0d55a7e7d33c12ef8335e2b3f3e7646e119e61"
    ],
    "packed": [
-    15828278,
+    15828277,
     16299945,
     16531089,
-    16458766,
-    15859501,
-    16060675,
-    16317081,
-    16610005,
-    16660496,
-    16674761,
-    16672977,
-    16642813,
-    16640878,
-    15397864,
-    12061285,
-    12316968,
-    14161513,
-    6705271
+    16425669,
+    15842168,
+    16099410,
+    16256293,
+    16571959,
+    16669371,
+    16680225,
+    16659930,
+    16652943,
+    16629579,
+    15966241,
+    12592451,
+    12020747,
+    14096323,
+    10655773
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,8 +153,7 @@
   }
  },
  "notes": [
-  "Lebensanzeigen mit Gesichtern, und Bosse haben ihren eigenen Schmuckrahmen",
-  "Nach einer Niederlage siehst du groß und deutlich, wie du wieder aufstehst",
-  "Ottilies Letzte Ruhe füllt jetzt die ganze Halle: Weglaufen hilft nicht mehr"
+  "Elite und seltene Gegner: acht Sonderlinge mit eigenem Rahmen, eigenen Angriffen und besserer Beute",
+  "Löcher im Boden sind jetzt echt: Ihr und die Gegner werdet darin langsamer, und wer hineinrennt, stolpert"
  ]
 }
