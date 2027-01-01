@@ -1,6 +1,6 @@
 {
- "build": 202701011114,
- "version": "0.6.1.1 (01011114)",
+ "build": 202701011337,
+ "version": "0.6.1.2 (01011337)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
@@ -14,13 +14,22 @@
     "709a7d966204edff09a5a20dfd68c866c00803610470d2a07deac4ca4a3d516b",
     "64422fc90c23cb588809c20b98904a4fc9195366f9f27e15d5bfe94f885806d6",
     "457623334f1598b380494307079bfa4507abd6c5948e4a964774c5ef722bda91"
+   ],
+   "packed": [
+    7179335,
+    7132632,
+    6537235,
+    6880560,
+    5006582,
+    2831109,
+    2337655
    ]
   },
   "Emberfour.pck": {
-   "sha256": "1ca1b52bc90219a6980c3866ce56bedb4dfde3dbd4a7169c6255dd82f47f181c",
-   "size": 278615424,
+   "sha256": "8054f21c8a95f8e60d985ca31b57ef5dd255c544b024340d499603b84d0fbe7b",
+   "size": 280958120,
    "parts": [
-    "e34965900fc98c78e53e017ffc0df0dbb02d74493f6b3d0b7f6f4a8ca4b884c7",
+    "26423383095a64db5b98da902b9f570d4c204efbb46db5983c55d828d15ba787",
     "38b0d036ba898abda0e91c631a2157bcc33596042f3978c9b08e10602bb1bae2",
     "662c996afc82a79e68366b4cd25fdb16df5400ab57f1191732ff6333129b76f2",
     "c2e44c8c03f35fe5d5527eaf55bb9324e8d4934641bd598750445eacf16ba58f",
@@ -31,12 +40,31 @@
     "fbbcfe26bdc6e45214f59c23f09b5dd9dfa44650c870b02b59f02289f1ae79f8",
     "c62a1158eb4d34ea6e3872006255872c1e59b7630e560a1e9cf6b69e17b75b69",
     "92cea44eaee23db6e413a30c9ec5f061ccfef0118a22b9c68e982f58ea84eb32",
-    "61b2aea07ebe2ee21b93d1ef94d2f2e5055af3639e0bab09f29512bca1f6ed28",
-    "3f02e6c7e3c760bdc57ef0ba5da7dabf8a61ed07d6e756220acd4ee85a09b7a6",
-    "0a77fe3da408c23f6d6f843bdf86186f3578aec717eec9a69fab36dfe83837ae",
-    "2db61149d665fc6ed1a62102f5f78eddef8584a57876c74da534f711041f93be",
-    "71760897d2d4386c9dc42d94f329f86615bb3aba2b7a263358e73614a0a08f02",
-    "2d0c7448f0e836656800bf62724e85d75adb1d61b1ee9bc892ede346d0d76529"
+    "ee057cc0c9da03e186453b12884e0fff01ddc81368df70cc02abbf8a23b4ae76",
+    "729704444f6a65fe14a95f90f7cf8d0acdecb7bbecd64e0da2f1e3edcf8573a8",
+    "3e12e9bc771ece5939c4dc77afc30efa1dbd6d2eaf941f9e217d813b6f1ee517",
+    "e37d1aa03eda2db21f48e65f1b55f427c8eb16a69655832e2bbc79a077a13ed6",
+    "0b00b762cb8e4404e3d81d881f0b608cbf319ed6c6ec76380653e4062c1b96de",
+    "12fe2af139b84f0bd315cd5f152a8f5599700421b664f36a8bb5b850b0349478"
+   ],
+   "packed": [
+    15828356,
+    16299659,
+    16531336,
+    16323041,
+    15992438,
+    16042545,
+    16486395,
+    16683764,
+    16671175,
+    16668648,
+    16651813,
+    16646163,
+    16374106,
+    13553920,
+    12106296,
+    13958529,
+    9919436
    ]
   },
   "lizenzen/AMD_FSR_SDK_LICENSE.txt": {
@@ -44,6 +72,9 @@
    "size": 4141,
    "parts": [
     "d9fc417006f8e127f8d1c5bc48b15ac170939cfe4b4ec1b2328ad5d14a78a18d"
+   ],
+   "packed": [
+    1677
    ]
   },
   "lizenzen/godot-fsr-upscaler_MIT.txt": {
@@ -51,6 +82,9 @@
    "size": 1069,
    "parts": [
     "3c07f69484c2a949f4f97ac84f301058a78353ad03d4a29f0afa6f689649118d"
+   ],
+   "packed": [
+    650
    ]
   },
   "lizenzen/ml_upscaler_LICENSE.txt": {
@@ -58,6 +92,9 @@
    "size": 1066,
    "parts": [
     "648d50fd43c7cc87f54989048bacbd4589039d8d75884ed691a8996ebc32bc58"
+   ],
+   "packed": [
+    645
    ]
   },
   "ml_upscaler.dll": {
@@ -65,6 +102,9 @@
    "size": 245248,
    "parts": [
     "33b1d623cdeb1a0b958b0c8fa57daee5714b2a82a8d1f491d5f3ce984a236fd5"
+   ],
+   "packed": [
+    103821
    ]
   },
   "ml_upscaler_layer.json": {
@@ -72,10 +112,14 @@
    "size": 294,
    "parts": [
     "0e7415cabc75f67b06e8d7a70ead15febfbe5f937c32fcfb7f9c66b55dc3ef60"
+   ],
+   "packed": [
+    220
    ]
   }
  },
  "notes": [
-  "Ein Absturz in der Stadt ist behoben. Alle in der Gruppe brauchen dieselbe Version."
+  "Der Launcher: Er sucht beim Start nach Updates, lädt sie von selbst und zeigt, was neu ist",
+  "Beim Laden stehen jetzt Menge, Tempo und Restzeit dabei"
  ]
 }

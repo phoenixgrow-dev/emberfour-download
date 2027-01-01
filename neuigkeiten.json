@@ -1,0 +1,23 @@
+[
+ {"version": "0.6.1.2", "datum": "2027-01-01",
+  "neu": ["Der Launcher: Er sucht beim Start nach Updates, lädt sie von selbst und zeigt, was neu ist", "Beim Laden stehen jetzt Menge, Tempo und Restzeit dabei"],
+  "behoben": []},
+ {"version": "0.6.1.1", "datum": "2027-01-01",
+  "neu": [],
+  "behoben": ["Ein Absturz, wenn eine Figur mit Lampen zerfiel"]},
+ {"version": "0.6.1", "datum": "2027-01-01",
+  "neu": ["Neuer Dungeon: Der laufende Hochofen mit Baron Rußhammer", "Regen flutet Räume in den Knochengrüften", "Offene Spiele im Heimnetz werden von selbst gefunden", "Neue Minimap, Zoom mit dem Mausrad, eine größere Stadt und Kegeln"],
+  "behoben": ["Ein Absturz in der Stadt", "Wer beim Laden stockt, fliegt nicht mehr aus der Gruppe", "Rätsel sind leichter zu verstehen"]},
+ {"version": "0.6.0", "datum": "2027-01-01",
+  "neu": ["Zwölf Klassen mit Level und Talentbäumen", "Eine Stadt, die mitwächst, und großes Umland mit Schloss und Arena", "Reiten, Turniere, Duelle und der Weltboss Summerich", "Neue Vorbosse mit Stimmen, dazu Fallen und Geheimkammern", "Neues Startmenü, neue Fenster und Tasten, echte Klänge und ein Intro", "Fehler direkt im Spiel melden"],
+  "behoben": []},
+ {"version": "0.5.0", "datum": "2026-12-31",
+  "neu": ["Beute: Jeder Boss lässt zwei Items fallen, ihr würfelt darum", "Jede Klasse hat ihre Rüstungsart, dazu leuchtende Sets", "Eigene Wohnung und gemeinsames Haus zum Einrichten", "Zauberbalken für alle"],
+  "behoben": []},
+ {"version": "0.4.0", "datum": "2026-12-31",
+  "neu": ["Attacken aufladen: Taste halten, loslassen", "Dungeon Knochengrüfte", "Neue Kampfzahlen und Schadensmeter"],
+  "behoben": []},
+ {"version": "0.3.0", "datum": "2026-12-31",
+  "neu": ["Einstellungen für Grafik, Ton, Steuerung und Spiel", "Alle Tasten frei belegbar", "Übungshof und Ausrüstung"],
+  "behoben": []}
+]
