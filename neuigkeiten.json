@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.5", "datum": "2027-01-01",
+  "neu": [],
+  "behoben": ["Das Spiel stürzt nicht mehr ab, wenn du deine Runde übers Internet öffnest"]},
  {"version": "0.6.2.4", "datum": "2027-01-01",
   "neu": ["Brodel, der Koch, hat eine echte Stimme und blubbert beim Reden", "Jost rennt nicht mehr stumm durch die Stadt, sondern redet mit, auch mit echter Stimme", "Schadens- und Heilzahlen haben eine neue Schrift"],
   "behoben": []},

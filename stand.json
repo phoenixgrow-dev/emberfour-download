@@ -1,6 +1,6 @@
 {
- "build": 202701011930,
- "version": "0.6.2.4 (01011930)",
+ "build": 202701012033,
+ "version": "0.6.2.5 (01012033)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,10 +38,10 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "94e544432a5afaa4ca2af5a2cd43d5d9a1a0bb975ba6756fe78dbcba39f219da",
-   "size": 300804148,
+   "sha256": "db93288c6f3130e031365c7b4e18e445e930b795daaeca261708fe7685f522cd",
+   "size": 300804276,
    "parts": [
-    "113153aae5b5f0de272bdb2f4fd50860439a7bf11598b1c07ff4280d56823e28",
+    "e1b100b48d66d449c9f5bc8c4642cc41e45ee7c641593a2c3f30145fffc6475a",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
@@ -58,10 +58,10 @@
     "03a359d8cf6919c95160e689ae0a0b6bcab2b249f4ad0b2b3a6f7aabbab2f07d",
     "9e1f33156709367b019b096e7f61b9bf568dd594ab284425dc07043df77b66f5",
     "6343410349a5c64f180c4996fb1e580a76cd8beaf6b1f1d12b2e030cc8d4d0c8",
-    "906328dbd10a9314c70a4666bd154acd63880d2d8c49fabd7b66f585bd53437a"
+    "8430ae0ca092a3345737b262569e01a563a1e4f2e50c1001d172834b0963ce36"
    ],
    "packed": [
-    15828274,
+    15828276,
     16299945,
     16531089,
     16425669,
@@ -78,7 +78,7 @@
     12887351,
     12048463,
     14036294,
-    12421756
+    12421816
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,8 +153,6 @@
   }
  },
  "notes": [
-  "Brodel, der Koch, hat eine echte Stimme und blubbert beim Reden",
-  "Jost rennt nicht mehr stumm durch die Stadt, sondern redet mit, auch mit echter Stimme",
-  "Schadens- und Heilzahlen haben eine neue Schrift"
+  "Das Spiel stürzt nicht mehr ab, wenn du deine Runde übers Internet öffnest"
  ]
 }
