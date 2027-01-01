@@ -1,6 +1,6 @@
 {
- "build": 202701010255,
- "version": "0.6.0.1 (01010255)",
+ "build": 202701010304,
+ "version": "0.6.0.2 (01010304)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "Emberfour.exe": {
@@ -17,10 +17,10 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "c44208c8a5497ebde1a4436d1b3ddf472b6ad12cb9258fc587d08938518a8878",
-   "size": 183452508,
+   "sha256": "ff85713bc84763c5b5e093269b10110305315640080cea1fdcafb8eb3d3dc1a6",
+   "size": 183459608,
    "parts": [
-    "bfb9cda3a49b25d06bae95c208003d801de812cd0b0404096b1b75a4d701f80e",
+    "2a1d4195a75110bf48254e4c30506daeef354bdc64c842fd8d808e04497e45f9",
     "1c00563d96ac265b6749fb9f9d1d92d2d98f0efa21760b8c2337fa3b6d8e9683",
     "355a18c52c1e1b1db8af1eba2b49ec66c208d183eae70914bad132b430ef0cc2",
     "902980b376c562ca66427e163f3dfcc7065b7901ce96733f49c0e7f0012e3430",
@@ -30,7 +30,7 @@
     "da9650f6cf855204b0784d31a6c06a76a56c79d08046306ef417aa5b3bacb9e1",
     "ef668e005297f447e9e2230f9f837b55f1fe93d25d60629f7894aab78c3fccdb",
     "48342a6aefab8a4f5f68200509af727323fdd0a06488d2380d5c5393f9aed829",
-    "545e2a390d13622854e310a4b6849ab2b9926b95b125608c87c5be94f4bae266"
+    "a622fc81ee73f67d2d3443e389278cafd0d127ab93a43897f9ad973921f7a323"
    ]
   },
   "lizenzen/AMD_FSR_SDK_LICENSE.txt": {
@@ -70,7 +70,7 @@
   }
  },
  "notes": [
-  "Fehler direkt im Spiel melden: Taste F7 oder im Startmenü",
-  "Stadtleute können im Vorbeigehen sprechen, sobald es Aufnahmen gibt"
+  "Meldungen gehen jetzt direkt an uns, kein Link mehr nötig",
+  "Der Käfer neben der Minimap öffnet das Meldefenster"
  ]
 }
