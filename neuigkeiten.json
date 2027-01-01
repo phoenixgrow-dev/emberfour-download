@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.3", "datum": "2027-01-01",
+  "neu": ["Der Hochofen hat eigene Beute: acht neue Sets und sieben Waffen, vom Dampfkessel auf der Schulter bis zur Abrissbirne", "Alles anprobieren ist weg: Ausrüstung gibt es nur noch als Beute", "Im Startmenü steht das Logo in der Mitte, und die Flamme darin brennt"],
+  "behoben": ["Wer bei Ottilie im Grab liegt, kann dort nicht mehr angreifen oder hinausspringen"]},
  {"version": "0.6.2.2", "datum": "2027-01-01",
   "neu": ["Elite und seltene Gegner: acht Sonderlinge mit eigenem Rahmen, eigenen Angriffen und besserer Beute", "Löcher im Boden sind jetzt echt: Ihr und die Gegner werdet darin langsamer, und wer hineinrennt, stolpert"],
   "behoben": []},
