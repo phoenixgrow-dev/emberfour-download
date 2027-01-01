@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.7", "datum": "2027-01-01",
+  "neu": ["Das Charakterfenster zeigt groß, welche Rüstung und welche Waffen du tragen kannst"],
+  "behoben": ["Grauer Krempel lässt sich in der Stadt verkaufen"]},
  {"version": "0.6.2.6", "datum": "2027-01-01",
   "neu": ["Nach einem Event kämpfen alle Geretteten mit, nicht nur der Anführer", "Esc schließt jedes offene Fenster, das oberste zuerst"],
   "behoben": ["Lagen zwei Fenster übereinander, fing die Kamera nach dem Schließen die Maus"]},

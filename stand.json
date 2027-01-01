@@ -1,6 +1,6 @@
 {
- "build": 202701012106,
- "version": "0.6.2.6 (01012106)",
+ "build": 202701012138,
+ "version": "0.6.2.7 (01012138)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,10 +38,10 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "1c35aa17a6c3a87fda1b30d89635edf4514b5a72501d348ad235904ae9c86ce1",
-   "size": 300810116,
+   "sha256": "c85e8d2845bc3e1d26754bdad1721271251a5151a7f9e179ccb3ae733904284a",
+   "size": 300811924,
    "parts": [
-    "ad487f90096a1bbf1c420dd7b5d444fca571a69444e6775ec72a511c473fd4d3",
+    "67ab739e41fdf215c10a29038d5558a0ba1168cf18784adab173aeac6f83f616",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
@@ -58,10 +58,10 @@
     "03a359d8cf6919c95160e689ae0a0b6bcab2b249f4ad0b2b3a6f7aabbab2f07d",
     "9e1f33156709367b019b096e7f61b9bf568dd594ab284425dc07043df77b66f5",
     "6343410349a5c64f180c4996fb1e580a76cd8beaf6b1f1d12b2e030cc8d4d0c8",
-    "72a40e5a5f5d39c1b919905cc7a5cdaf0c3466334232ea97de852b8df40d02eb"
+    "8ac4da49fefa1ba0b48ae964c89f190ecbea31bfa39ef76bbc26407ac1541688"
    ],
    "packed": [
-    15828274,
+    15828283,
     16299945,
     16531089,
     16425669,
@@ -78,7 +78,7 @@
     12887351,
     12048463,
     14036294,
-    12427022
+    12428822
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,8 +153,7 @@
   }
  },
  "notes": [
-  "Nach einem Event kämpfen alle Geretteten mit, nicht nur der Anführer",
-  "Esc schließt jedes offene Fenster, das oberste zuerst",
-  "Lagen zwei Fenster übereinander, fing die Kamera nach dem Schließen die Maus"
+  "Das Charakterfenster zeigt groß, welche Rüstung und welche Waffen du tragen kannst",
+  "Grauer Krempel lässt sich in der Stadt verkaufen"
  ]
 }
