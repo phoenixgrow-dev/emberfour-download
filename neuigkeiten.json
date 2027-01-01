@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.9", "datum": "2027-01-01",
+  "neu": ["Rechtsklick auf dich selbst: Tank, Heilung oder Schaden dazuholen. Ein passender Abenteurer kommt zu dir, auch nachts"],
+  "behoben": ["In der kleinen Stadt gab es keinen Abenteurer für Schaden. Jetzt wohnen von Anfang an zwei dort", "Gesichter, Rahmen und Symbole an den Lebensanzeigen sind jetzt scharf statt pixelig"]},
  {"version": "0.6.2.8", "datum": "2027-01-01",
   "neu": ["Als Gast kannst du allein in eine Solo-Inni gehen und kommst danach von selbst in die Runde zurück"],
   "behoben": ["Das Tor zur Solo-Inni wartet im Mehrspieler nicht mehr umsonst auf alle", "Säulen, Birken und Sargstapel fallen vom Treffer weg statt in irgendeine Richtung", "Gesprochene Stimmen gehen im Kampf nicht mehr zwischen Musik und Effekten unter"]},

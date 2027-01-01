@@ -1,6 +1,6 @@
 {
- "build": 202701012241,
- "version": "0.6.2.8 (01012241)",
+ "build": 202701012335,
+ "version": "0.6.2.9 (01012335)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,47 +38,49 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "2ccb4505c7cf2853f734b3f19d20770c4f81e8d4db0a072315ed86ced6e5e6f0",
-   "size": 300819976,
+   "sha256": "983e25c06aec68651eb612caaf18da193a0372cc2c59ef9b162e54195a7c2806",
+   "size": 312560072,
    "parts": [
-    "5d52ab115766fc570a78db4de9b46e7ee54b36e7db14418c4f2db0f9f106228f",
+    "7fa20997568d8571285c7036b4c48d6b3ebc004cf9caa67db8234f98f5d7c7d3",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
     "4e4b24d382f99af2200760c60f89d7c0de193ced5b81d36cd98c4f93019067aa",
     "d80f9345973eaac3554e0494087d0baadf6b2568093a423b51a2d5fbf3afd779",
-    "d03042c0d68dba872be50886595f50501e32d7732359cb6469e647c77de7dc0a",
-    "fe5ec064f0f5422237ce0d067ea65d1c893ad2517dfe6300d0c2bc8f1775e85c",
-    "03732bcadf651eb2801405f746b4b23ac145a2021c1b8545bbba112516739e07",
-    "99178125de26377beb3763269eb7dd9f47be1dcefc58fef311ea95d48e0aaa83",
-    "e3dc69928d1b43b841904c90b709ecbd648e517768528a21f92be83fb1e165b6",
-    "5130c31deef450c9a437d0451a5804dcbc86331b86f6e33fb14f20de9a9b770a",
-    "6440426c380aa0f6e0826a01c21129f686224f4af1f68c82cfa18a3d531b86af",
-    "d9ab526d93200ddc7f4b22f21a75c2d544080584e7d75d7737e25159c05fd1f5",
-    "03a359d8cf6919c95160e689ae0a0b6bcab2b249f4ad0b2b3a6f7aabbab2f07d",
-    "9e1f33156709367b019b096e7f61b9bf568dd594ab284425dc07043df77b66f5",
-    "6343410349a5c64f180c4996fb1e580a76cd8beaf6b1f1d12b2e030cc8d4d0c8",
-    "f50144a9b2404fc47239c77b4fb07709e91b768dcf6bbb913b62a3c54bef0b40"
+    "9a56cded80349c135f311f0e002b06a6ab0cc21975dcdbfd220c31f580c89406",
+    "eb4517729bb06dc0405cb887ce08b4f29ac2805d24b450fff868c84031ab7b99",
+    "1fe9bb146a95bfad209b7eb1421bc0bfc763a6c3b031610905a287c5b0a1e3eb",
+    "5f6167ad529be1884b53fd2e758d51d43bc5049e3e8f6a3f5f837a9a40e6caad",
+    "efb267e33dbd22e9cad80a86d1042b2aae65d87bc0a0d5c27c3987665296e002",
+    "b44fad3e11859b56fe8573ed681679731dfeeaedcf56c77fc2d4134f297ea4c3",
+    "e6242941b9725a471e6d3e916c66c4f92c54dee431d8aae1793b96744856c19c",
+    "846639ad8c6c3252afd13fc26d244fa06486022bf437f2a9ea58d344b7f856b5",
+    "e80bc0be2ef6974bf4ac0b8bde39e6891acc0dfc416e3a7773869b39d0f3fa25",
+    "6f298531031c255f1c2ef9427c346d9e626cc2c5adc7fa05fd006e9fc80acf6a",
+    "1d37fd212b0400dfe5b1f9db31fa57e5ec2c6d95bd4760c013707a130d38f948",
+    "de641ce6eecb0ae4db61a7d22421501755472434a9812af25cd11d42c207426c",
+    "1125223f059efde84cfe51f600e50ea492ebffe827085e3b062d29607cee7c93"
    ],
    "packed": [
-    15828274,
+    15828276,
     16299945,
     16531089,
     16425669,
     15842168,
     16099410,
-    16258905,
-    16568423,
-    16664913,
-    16680362,
-    16661144,
-    16659465,
-    16624104,
-    16111002,
-    12887351,
-    12048463,
-    14036294,
-    12436418
+    16259957,
+    16561071,
+    16636564,
+    16660974,
+    16674934,
+    16672404,
+    16642942,
+    16640797,
+    15349102,
+    12251103,
+    12107603,
+    14243382,
+    8562435
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,9 +155,8 @@
   }
  },
  "notes": [
-  "Als Gast kannst du allein in eine Solo-Inni gehen und kommst danach von selbst in die Runde zurück",
-  "Das Tor zur Solo-Inni wartet im Mehrspieler nicht mehr umsonst auf alle",
-  "Säulen, Birken und Sargstapel fallen vom Treffer weg statt in irgendeine Richtung",
-  "Gesprochene Stimmen gehen im Kampf nicht mehr zwischen Musik und Effekten unter"
+  "Rechtsklick auf dich selbst: Tank, Heilung oder Schaden dazuholen. Ein passender Abenteurer kommt zu dir, auch nachts",
+  "In der kleinen Stadt gab es keinen Abenteurer für Schaden. Jetzt wohnen von Anfang an zwei dort",
+  "Gesichter, Rahmen und Symbole an den Lebensanzeigen sind jetzt scharf statt pixelig"
  ]
 }
