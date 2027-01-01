@@ -1,6 +1,6 @@
 {
- "build": 202701011913,
- "version": "0.6.2.3 (01011913)",
+ "build": 202701011930,
+ "version": "0.6.2.4 (01011930)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,47 +38,47 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "f479f18f77e7ee84ec08dfda92f0df21f4732b2244f3d5ecd817eca9329e518a",
-   "size": 299718884,
+   "sha256": "94e544432a5afaa4ca2af5a2cd43d5d9a1a0bb975ba6756fe78dbcba39f219da",
+   "size": 300804148,
    "parts": [
-    "c80725c3cf4736f7dccf8448397773bb3749294e177c0346e372bd4c8b7c6f3d",
+    "113153aae5b5f0de272bdb2f4fd50860439a7bf11598b1c07ff4280d56823e28",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
     "4e4b24d382f99af2200760c60f89d7c0de193ced5b81d36cd98c4f93019067aa",
     "d80f9345973eaac3554e0494087d0baadf6b2568093a423b51a2d5fbf3afd779",
     "d03042c0d68dba872be50886595f50501e32d7732359cb6469e647c77de7dc0a",
-    "51f5d3dfaf8c72d93731ff63cc5027da9b4c53b5ebce261c456d2c6c8c2d370a",
-    "03807cb5b1224015ae010b8e57927083f8c6cf13aeaa17c970b277d1f22c0516",
-    "136d41de70c914f895679c2bb465e9ef655a198af4c3c762ca3b980d50b53890",
-    "1aa5fe4c42f10e4a5319712646c18ef473fd97bb6bb80e19f22c76f1174ba0b8",
-    "d7da3497e1c42c68ddea4c7e31a7e66426b282851fcbf6555d4adb4adf50e66c",
-    "bed2c5ac999fc48281bdeb5a11711fb23c56d57217d610b8147c32270a32c5c8",
-    "5194d1844bffea0fa81c9364da54a621c5386afdcd03115327f45106880a9250",
-    "3b05c84403f3aa4f610a66bf30b92fca60bc5f4858f5c15f7b513f8a76e64824",
-    "b34974420cca301697874c70e680cf953accc21f4a83691b719ffbc28bb30a6a",
-    "8fd5a9a6080d4e7d75d352859413e172ea4698aaf23cc0b07adb8c08b02568aa",
-    "2cd5655fcf6f169722010c664c89461718246caa7136fa4f7e838e120bac19a6"
+    "fe5ec064f0f5422237ce0d067ea65d1c893ad2517dfe6300d0c2bc8f1775e85c",
+    "03732bcadf651eb2801405f746b4b23ac145a2021c1b8545bbba112516739e07",
+    "99178125de26377beb3763269eb7dd9f47be1dcefc58fef311ea95d48e0aaa83",
+    "e3dc69928d1b43b841904c90b709ecbd648e517768528a21f92be83fb1e165b6",
+    "5130c31deef450c9a437d0451a5804dcbc86331b86f6e33fb14f20de9a9b770a",
+    "6440426c380aa0f6e0826a01c21129f686224f4af1f68c82cfa18a3d531b86af",
+    "d9ab526d93200ddc7f4b22f21a75c2d544080584e7d75d7737e25159c05fd1f5",
+    "03a359d8cf6919c95160e689ae0a0b6bcab2b249f4ad0b2b3a6f7aabbab2f07d",
+    "9e1f33156709367b019b096e7f61b9bf568dd594ab284425dc07043df77b66f5",
+    "6343410349a5c64f180c4996fb1e580a76cd8beaf6b1f1d12b2e030cc8d4d0c8",
+    "906328dbd10a9314c70a4666bd154acd63880d2d8c49fabd7b66f585bd53437a"
    ],
    "packed": [
-    15828276,
+    15828274,
     16299945,
     16531089,
     16425669,
     15842168,
     16099410,
     16258905,
-    16565169,
-    16666141,
-    16680425,
-    16660107,
-    16655339,
-    16628615,
-    16056785,
-    12782778,
-    12050727,
-    14010405,
-    11583944
+    16568423,
+    16664913,
+    16680362,
+    16661144,
+    16659465,
+    16624104,
+    16111002,
+    12887351,
+    12048463,
+    14036294,
+    12421756
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,9 +153,8 @@
   }
  },
  "notes": [
-  "Der Hochofen hat eigene Beute: acht neue Sets und sieben Waffen, vom Dampfkessel auf der Schulter bis zur Abrissbirne",
-  "Alles anprobieren ist weg: Ausrüstung gibt es nur noch als Beute",
-  "Im Startmenü steht das Logo in der Mitte, und die Flamme darin brennt",
-  "Wer bei Ottilie im Grab liegt, kann dort nicht mehr angreifen oder hinausspringen"
+  "Brodel, der Koch, hat eine echte Stimme und blubbert beim Reden",
+  "Jost rennt nicht mehr stumm durch die Stadt, sondern redet mit, auch mit echter Stimme",
+  "Schadens- und Heilzahlen haben eine neue Schrift"
  ]
 }
