@@ -1,6 +1,6 @@
 {
- "build": 202701011704,
- "version": "0.6.2 (01011704)",
+ "build": 202701011814,
+ "version": "0.6.2.1 (01011814)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,47 +38,47 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "9889873335fa838c00e519cb363a8cdde32316acf2d91ce9738ae3fdee7639d4",
-   "size": 292716980,
+   "sha256": "412599de6e3d492bb04d3a2d8bec9dabac7c790f8b349bf12e0af889a08c9477",
+   "size": 293311232,
    "parts": [
-    "c2b91a94043a7dca8073ba3ebbc993878a39dd7ad62de849265b0700abcce303",
+    "6c3b6e42e40cb32ed1252bd764bdf6796fed53be8ee5c1da942050127b443426",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "ef8af4f84f52ceb09ab3be2d97e5109a0b1d6935aab56af01ac66c700c8486b1",
     "616a30d441f214c8043d68fe885582fca728a99f1fabc71d560515c231b3129f",
     "9c76d9246176cbaccd7d1698091a4cf8805d5e65ba98e96c80163cc21221a363",
-    "a88405665765739f755dbfefa14c359a98b87f21296321a633d06778754a36a1",
-    "13c28bb869bf9086013887e39785401791ee95a0bc87dc2f9f7b8cd2099d02da",
-    "84751818d4b0168fdb441ca7a5d5b99ab0aaac6b584234142b6189b313fe8f25",
-    "0e765248559539b13938f881d7ad2154cc4533a44950446f7a66406cfc0bcaa4",
-    "061c65df12cfe5639b6204591983d1bf0213b9c069ca289228b9cf55ea871f45",
-    "e9273d2fcd4811905bd134461f4c00ad293855fb0e520902af3830280ee2a0c7",
-    "d116f0838201f59d6f141ee1985b224e402c1cec5f39da233460152446455cda",
-    "861db1fbcc734c7fed0903a0b87a36d00cf255923c2f46635121d62df873a2bd",
-    "23363820fbc067c0c1a4987663c06cef28fb25b946272c65ac50a303b3a9d8be",
-    "1516ae7bea707948ce0360cbb971a2a4622647407d9ed607465d6d230bb02034",
-    "673e4c451550e6266947d5b3254edc0031a8d98836e0fdcfdc5e5af32af76fce",
-    "f5a605033a16ecf01794dea3a33597bae6690b8447299c1218c5b40e5018cdc6"
+    "2a6f77d800bb27d8f40b00bf41cfb2a7e73d5587b5098f24f63aa420fb481eed",
+    "dd33ba372e270c75ed3b6b6b35e10ba7112a05c9e06b3ca19c3b9f457536bb77",
+    "ae3f138529e8a8d9b06c8e9eb345a5ed54403733a7610369aaadbaf745ec9115",
+    "eae40143f8bdc237308a893695124031c41796f86921cfbed56cbddabab0745f",
+    "9c4315429c840bca5ad05856ca35a591935bd72f9a0f0291fe2575dbc5eb8e97",
+    "1c3749b18566381ba6df021dab0a29339bfa115680758273cf19e352d911da92",
+    "9a08fa21636a1d9bee3bb7bf32b624f625ebc8bff791308e10a597bf474b97c1",
+    "78a62952fac4dcfcb873e2b4b5da533a52c759749d67019bf853d6790e4c13dd",
+    "7ed8eb8913b55ecb5d9f54919990f90325d28dc6fde0f70f8b46c853eaf0b60a",
+    "3a542f7cbbb55613a2ac2275752a37e58295fccc2383794e5a45f4b9dafea39e",
+    "8878d86fc22343c6051db4027a062606482fd7702e405ac0c9643fd6d4ce5d6c",
+    "c2791d041be0eb1aabe9d1189dfccf1d22e1373e131a4b40c1b5e4792edcbb41"
    ],
    "packed": [
-    15828274,
+    15828278,
     16299945,
     16531089,
     16458766,
     15859501,
     16060675,
-    16317043,
-    16611493,
-    16660815,
-    16675052,
-    16672285,
-    16642827,
-    16640689,
-    15166658,
-    12193022,
-    12418347,
-    14026318,
-    6247532
+    16317081,
+    16610005,
+    16660496,
+    16674761,
+    16672977,
+    16642813,
+    16640878,
+    15397864,
+    12061285,
+    12316968,
+    14161513,
+    6705271
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -153,9 +153,8 @@
   }
  },
  "notes": [
-  "Neuanfang: Alle starten einmal bei null, mit Charakteren und Stadt. Dein alter Stand bleibt als Sicherung auf dem PC, Einstellungen und Tasten bleiben",
-  "Übers Internet zusammen spielen: mit Code für Freunde oder offen für alle, ohne Router einzustellen",
-  "Stürzt der Host ab, übernimmt ein Mitspieler und die Runde geht weiter",
-  "Gäste nehmen den gemeinsamen Fortschritt mit in ihre eigene Stadt"
+  "Lebensanzeigen mit Gesichtern, und Bosse haben ihren eigenen Schmuckrahmen",
+  "Nach einer Niederlage siehst du groß und deutlich, wie du wieder aufstehst",
+  "Ottilies Letzte Ruhe füllt jetzt die ganze Halle: Weglaufen hilft nicht mehr"
  ]
 }
