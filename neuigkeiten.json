@@ -1,4 +1,7 @@
 [
+ {"version": "0.6.2.10", "datum": "2027-01-02",
+  "neu": ["Klick aufs Mausrad setzt einen Ping, Gegner markierst du jetzt mit T", "Im Intro steht jetzt, dass es noch überarbeitet wird"],
+  "behoben": ["Mitspieler kommen im Großen Ritt und im Bänderraub wieder vom Fleck", "In Löchern steckt man jetzt wirklich fest. Springen oder Ausweichen befreit dich", "Deine blauen Flächen sind im Umland und nach dem Dungeon wieder zu sehen"]},
  {"version": "0.6.2.9", "datum": "2027-01-01",
   "neu": ["Rechtsklick auf dich selbst: Tank, Heilung oder Schaden dazuholen. Ein passender Abenteurer kommt zu dir, auch nachts"],
   "behoben": ["In der kleinen Stadt gab es keinen Abenteurer für Schaden. Jetzt wohnen von Anfang an zwei dort", "Gesichter, Rahmen und Symbole an den Lebensanzeigen sind jetzt scharf statt pixelig"]},

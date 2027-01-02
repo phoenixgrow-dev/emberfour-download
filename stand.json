@@ -1,6 +1,6 @@
 {
- "build": 202701012335,
- "version": "0.6.2.9 (01012335)",
+ "build": 202701021907,
+ "version": "0.6.2.10 (01021907)",
  "quelle": "https://raw.githubusercontent.com/phoenixgrow-dev/emberfour-download/main",
  "files": {
   "EOSSDK-Win64-Shipping.dll": {
@@ -38,10 +38,10 @@
    ]
   },
   "Emberfour.pck": {
-   "sha256": "983e25c06aec68651eb612caaf18da193a0372cc2c59ef9b162e54195a7c2806",
-   "size": 312560072,
+   "sha256": "1a5a940b6624502fa2dad78da7363dd59719235ac1a929444b64502adb4f5d48",
+   "size": 312562824,
    "parts": [
-    "7fa20997568d8571285c7036b4c48d6b3ebc004cf9caa67db8234f98f5d7c7d3",
+    "b10a75ab7a05e9d8c184e51100b4ff6e2290bb7ee77dbb85a347aa950d916d69",
     "d3d15d3a73394d87c40869ccbd52ffa1dcffcc6d65b015c9464ffb46446ba54b",
     "8dbac5f531842683f2413471516c68fa8013abe74185ccdd7893357cc52df1a3",
     "e8079b8a039776f1c53ec889ae2ad201c48eeaae5c5c4709fafb4a29cf678d14",
@@ -59,10 +59,10 @@
     "6f298531031c255f1c2ef9427c346d9e626cc2c5adc7fa05fd006e9fc80acf6a",
     "1d37fd212b0400dfe5b1f9db31fa57e5ec2c6d95bd4760c013707a130d38f948",
     "de641ce6eecb0ae4db61a7d22421501755472434a9812af25cd11d42c207426c",
-    "1125223f059efde84cfe51f600e50ea492ebffe827085e3b062d29607cee7c93"
+    "98d767c194f2144b3a9f8ced51fbe8e03318a3c9f87ac7691f68a142814094b7"
    ],
    "packed": [
-    15828276,
+    15828285,
     16299945,
     16531089,
     16425669,
@@ -80,7 +80,7 @@
     12251103,
     12107603,
     14243382,
-    8562435
+    8564758
    ]
   },
   "libeosg.windows.template_release.x86_64.dll": {
@@ -155,8 +155,9 @@
   }
  },
  "notes": [
-  "Rechtsklick auf dich selbst: Tank, Heilung oder Schaden dazuholen. Ein passender Abenteurer kommt zu dir, auch nachts",
-  "In der kleinen Stadt gab es keinen Abenteurer für Schaden. Jetzt wohnen von Anfang an zwei dort",
-  "Gesichter, Rahmen und Symbole an den Lebensanzeigen sind jetzt scharf statt pixelig"
+  "Klick aufs Mausrad setzt einen Ping, Gegner markierst du jetzt mit T",
+  "Im Intro steht jetzt, dass es noch überarbeitet wird",
+  "Mitspieler kommen im Großen Ritt und im Bänderraub wieder vom Fleck",
+  "In Löchern steckt man jetzt wirklich fest. Springen oder Ausweichen befreit dich"
  ]
 }
